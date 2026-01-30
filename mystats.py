@@ -1,0 +1,3 @@
+class StatisticsTool:
+    def __init__(self, data):
+        self.data = data
