@@ -1,4 +1,5 @@
 from math_utils import square, mean
+from mystats import StatisticsTool
 
 num = 3
 result = square(num)
