@@ -8,3 +8,6 @@ class Student:
     def add_marks(self, mark):
         self.marks.append(mark)
         
+    def calculate_average(self):
+        avg = sum(self.marks) / len(self.marks)
+        return avg
