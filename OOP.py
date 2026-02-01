@@ -11,3 +11,14 @@ class Student:
     def calculate_average(self):
         avg = sum(self.marks) / len(self.marks)
         return avg
+        def get_grade(self):
+    
+    avg = self.calculate_average()
+        
+    if avg >= 80:
+            return "A"
+    elif avg >= 70:
+            return "B"
+        else:
+            return "F"
+    
